@@ -1,0 +1,444 @@
+[2026-07-17 17:29:03] Lidar locked target. Tracking
+[2026-07-17 17:29:03] TCP listening on 5000
+[2026-07-17 17:29:03] GUI started
+[2026-07-17 17:29:10] Setting drives to CCL mode
+[2026-07-17 17:29:10] TCP send failed: no connection
+[2026-07-17 17:29:21] Robot connected: ('10.10.10.123', 34386)
+[2026-07-17 17:29:26] Setting drives to CCL mode
+[2026-07-17 17:29:26] Finished waiting on Robot
+[2026-07-17 17:29:28] Homing Robot
+[2026-07-17 17:29:50] Finished waiting on Robot
+[2026-07-17 17:29:50] Robot Finished Homing
+[2026-07-17 17:29:53] Starting tuning run
+[2026-07-17 17:29:53] Sent to Tuner: 1,0,0,0
+[2026-07-17 17:29:53] Received from Tuner:
+11,1,0,0
+[2026-07-17 17:29:53] Successfully Connected. Algorithm: Bayesian Optimization
+[2026-07-17 17:29:54] --- STARTING ITERATION 1 ---
+[2026-07-17 17:29:54] Sent to Tuner: 2,0,0,0
+[2026-07-17 17:29:54] Received from Tuner:
+12,8260,4160,1320
+13,2380,4360,8700
+[2026-07-17 17:29:54] Parsed PIDs -> Lin: (8260, 4160, 1320) | Ang: (2380, 4360, 8700)
+[2026-07-17 17:29:54] Commanding robot to execute test move
+[2026-07-17 17:30:00] Received J: 748.0
+[2026-07-17 17:30:01] Finished waiting on Robot
+[2026-07-17 17:30:01] Current cost after test 748.0
+[2026-07-17 17:30:02] Sample 1: LIDAR=(2081.000, 661.000), ROBOT=(2063.000, 614.000), Distance=50.329
+[2026-07-17 17:30:02] Sample 2: LIDAR=(2080.000, 651.000), ROBOT=(2063.000, 614.000), Distance=40.719
+[2026-07-17 17:30:02] Sample 3: LIDAR=(2076.000, 658.000), ROBOT=(2063.000, 614.000), Distance=45.880
+[2026-07-17 17:30:02] Sample 4: LIDAR=(2078.000, 655.000), ROBOT=(2063.000, 614.000), Distance=43.658
+[2026-07-17 17:30:02] Sample 5: LIDAR=(2079.000, 651.000), ROBOT=(2063.000, 614.000), Distance=40.311
+[2026-07-17 17:30:02] Average distance over 5 samples: 44.179
+[2026-07-17 17:30:03] Offset in odometry vs Lidar Detected. Re-Home is reccomended
+[2026-07-17 17:30:03] --- STARTING ITERATION 2 ---
+[2026-07-17 17:30:03] Sent to Tuner: 2,748.0,0,0
+[2026-07-17 17:30:03] Received from Tuner:
+12,18060,1180,4470
+13,2560,3950,11090
+[2026-07-17 17:30:03] Parsed PIDs -> Lin: (18060, 1180, 4470) | Ang: (2560, 3950, 11090)
+[2026-07-17 17:30:04] Commanding robot to execute test move
+[2026-07-17 17:30:13] Received J: 695.0
+[2026-07-17 17:30:14] Finished waiting on Robot
+[2026-07-17 17:30:14] Current cost after test 695.0
+[2026-07-17 17:30:15] Sample 1: LIDAR=(982.000, 644.000), ROBOT=(946.000, 638.000), Distance=36.497
+[2026-07-17 17:30:15] Sample 2: LIDAR=(981.000, 647.000), ROBOT=(946.000, 638.000), Distance=36.139
+[2026-07-17 17:30:15] Sample 3: LIDAR=(970.000, 650.000), ROBOT=(946.000, 638.000), Distance=26.833
+[2026-07-17 17:30:15] Sample 4: LIDAR=(975.000, 642.000), ROBOT=(946.000, 638.000), Distance=29.275
+[2026-07-17 17:30:15] Sample 5: LIDAR=(982.000, 637.000), ROBOT=(946.000, 638.000), Distance=36.014
+[2026-07-17 17:30:15] Average distance over 5 samples: 32.951
+[2026-07-17 17:30:15] Offset in odometry vs Lidar Detected. Re-Home is reccomended
+[2026-07-17 17:30:16] --- STARTING ITERATION 3 ---
+[2026-07-17 17:30:16] Sent to Tuner: 2,695.0,0,0
+[2026-07-17 17:30:16] Received from Tuner:
+12,16410,4380,13650
+13,950,2350,13840
+[2026-07-17 17:30:16] Parsed PIDs -> Lin: (16410, 4380, 13650) | Ang: (950, 2350, 13840)
+[2026-07-17 17:30:16] Commanding robot to execute test move
+[2026-07-17 17:30:23] Received J: 643.0
+[2026-07-17 17:30:24] Finished waiting on Robot
+[2026-07-17 17:30:24] Current cost after test 643.0
+[2026-07-17 17:30:25] Sample 1: LIDAR=(1940.000, 661.000), ROBOT=(1924.000, 605.000), Distance=58.241
+[2026-07-17 17:30:25] Sample 2: LIDAR=(1939.000, 669.000), ROBOT=(1924.000, 605.000), Distance=65.734
+[2026-07-17 17:30:25] Sample 3: LIDAR=(1939.000, 669.000), ROBOT=(1924.000, 605.000), Distance=65.734
+[2026-07-17 17:30:25] Sample 4: LIDAR=(1932.000, 669.000), ROBOT=(1924.000, 605.000), Distance=64.498
+[2026-07-17 17:30:25] Sample 5: LIDAR=(1932.000, 669.000), ROBOT=(1924.000, 605.000), Distance=64.498
+[2026-07-17 17:30:26] Average distance over 5 samples: 63.741
+[2026-07-17 17:30:26] Offset in odometry vs Lidar Detected. Re-Home is reccomended
+[2026-07-17 17:30:26] --- STARTING ITERATION 4 ---
+[2026-07-17 17:30:26] Sent to Tuner: 2,643.0,0,0
+[2026-07-17 17:30:26] Received from Tuner:
+12,3570,4000,8130
+13,8730,2720,12290
+[2026-07-17 17:30:26] Parsed PIDs -> Lin: (3570, 4000, 8130) | Ang: (8730, 2720, 12290)
+[2026-07-17 17:30:26] Commanding robot to execute test move
+[2026-07-17 17:30:38] Received J: 569.0
+[2026-07-17 17:30:39] Finished waiting on Robot
+[2026-07-17 17:30:39] Current cost after test 569.0
+[2026-07-17 17:30:40] Sample 1: LIDAR=(1195.000, 638.000), ROBOT=(1136.000, 599.000), Distance=70.725
+[2026-07-17 17:30:40] Sample 2: LIDAR=(1188.000, 618.000), ROBOT=(1136.000, 599.000), Distance=55.362
+[2026-07-17 17:30:40] Sample 3: LIDAR=(1173.000, 596.000), ROBOT=(1136.000, 599.000), Distance=37.121
+[2026-07-17 17:30:40] Sample 4: LIDAR=(1164.000, 596.000), ROBOT=(1136.000, 599.000), Distance=28.160
+[2026-07-17 17:30:40] Sample 5: LIDAR=(1156.000, 601.000), ROBOT=(1136.000, 599.000), Distance=20.100
+[2026-07-17 17:30:40] Average distance over 5 samples: 42.294
+[2026-07-17 17:30:40] Offset in odometry vs Lidar Detected. Re-Home is reccomended
+[2026-07-17 17:30:41] --- STARTING ITERATION 5 ---
+[2026-07-17 17:30:41] Sent to Tuner: 2,569.0,0,0
+[2026-07-17 17:30:41] Received from Tuner:
+12,7700,2210,29790
+13,2590,1240,4530
+[2026-07-17 17:30:41] Parsed PIDs -> Lin: (7700, 2210, 29790) | Ang: (2590, 1240, 4530)
+[2026-07-17 17:30:41] Commanding robot to execute test move
+[2026-07-17 17:30:52] Received J: 817.0
+[2026-07-17 17:30:53] Finished waiting on Robot
+[2026-07-17 17:30:53] Current cost after test 817.0
+[2026-07-17 17:30:54] Sample 1: LIDAR=(1691.000, 612.000), ROBOT=(1666.000, 569.000), Distance=49.739
+[2026-07-17 17:30:54] Sample 2: LIDAR=(1688.000, 616.000), ROBOT=(1666.000, 569.000), Distance=51.894
+[2026-07-17 17:30:54] Sample 3: LIDAR=(1690.000, 615.000), ROBOT=(1666.000, 569.000), Distance=51.884
+[2026-07-17 17:30:54] Sample 4: LIDAR=(1687.000, 616.000), ROBOT=(1666.000, 569.000), Distance=51.478
+[2026-07-17 17:30:54] Sample 5: LIDAR=(1686.000, 614.000), ROBOT=(1666.000, 569.000), Distance=49.244
+[2026-07-17 17:30:54] Average distance over 5 samples: 50.848
+[2026-07-17 17:30:54] Offset in odometry vs Lidar Detected. Re-Home is reccomended
+[2026-07-17 17:30:55] --- STARTING ITERATION 6 ---
+[2026-07-17 17:30:55] Sent to Tuner: 2,817.0,0,0
+[2026-07-17 17:30:55] Received from Tuner:
+12,8500,3990,23540
+13,8260,2170,13930
+[2026-07-17 17:30:55] Parsed PIDs -> Lin: (8500, 3990, 23540) | Ang: (8260, 2170, 13930)
+[2026-07-17 17:30:55] Commanding robot to execute test move
+[2026-07-17 17:31:08] Received J: 564.0
+[2026-07-17 17:31:09] Finished waiting on Robot
+[2026-07-17 17:31:09] Current cost after test 564.0
+[2026-07-17 17:31:09] Sample 1: LIDAR=(1134.000, 579.000), ROBOT=(1111.000, 571.000), Distance=24.352
+[2026-07-17 17:31:10] Sample 2: LIDAR=(1132.000, 571.000), ROBOT=(1111.000, 571.000), Distance=21.000
+[2026-07-17 17:31:10] Sample 3: LIDAR=(1135.000, 584.000), ROBOT=(1111.000, 571.000), Distance=27.295
+[2026-07-17 17:31:10] Sample 4: LIDAR=(1140.000, 585.000), ROBOT=(1111.000, 571.000), Distance=32.202
+[2026-07-17 17:31:10] Sample 5: LIDAR=(1129.000, 584.000), ROBOT=(1111.000, 571.000), Distance=22.204
+[2026-07-17 17:31:10] Average distance over 5 samples: 25.410
+[2026-07-17 17:31:11] --- STARTING ITERATION 7 ---
+[2026-07-17 17:31:11] Sent to Tuner: 2,564.0,0,0
+[2026-07-17 17:31:11] Received from Tuner:
+12,10820,3180,6750
+13,6140,340,13530
+[2026-07-17 17:31:11] Parsed PIDs -> Lin: (10820, 3180, 6750) | Ang: (6140, 340, 13530)
+[2026-07-17 17:31:11] Commanding robot to execute test move
+[2026-07-17 17:31:19] Received J: 502.0
+[2026-07-17 17:31:19] Finished waiting on Robot
+[2026-07-17 17:31:20] Current cost after test 502.0
+[2026-07-17 17:31:20] Sample 1: LIDAR=(1892.000, 581.000), ROBOT=(1867.000, 526.000), Distance=60.415
+[2026-07-17 17:31:20] Sample 2: LIDAR=(1880.000, 588.000), ROBOT=(1867.000, 526.000), Distance=63.348
+[2026-07-17 17:31:20] Sample 3: LIDAR=(1891.000, 591.000), ROBOT=(1867.000, 526.000), Distance=69.289
+[2026-07-17 17:31:21] Sample 4: LIDAR=(1894.000, 585.000), ROBOT=(1867.000, 526.000), Distance=64.885
+[2026-07-17 17:31:21] Sample 5: LIDAR=(1897.000, 584.000), ROBOT=(1867.000, 526.000), Distance=65.299
+[2026-07-17 17:31:21] Average distance over 5 samples: 64.647
+[2026-07-17 17:31:21] Offset in odometry vs Lidar Detected. Re-Home is reccomended
+[2026-07-17 17:31:21] --- STARTING ITERATION 8 ---
+[2026-07-17 17:31:22] Sent to Tuner: 2,502.0,0,0
+[2026-07-17 17:31:22] Received from Tuner:
+12,15780,2600,11540
+13,9010,700,12940
+[2026-07-17 17:31:22] Parsed PIDs -> Lin: (15780, 2600, 11540) | Ang: (9010, 700, 12940)
+[2026-07-17 17:31:22] Commanding robot to execute test move
+[2026-07-17 17:31:33] Received J: 572.0
+[2026-07-17 17:31:33] Finished waiting on Robot
+[2026-07-17 17:31:33] Current cost after test 572.0
+[2026-07-17 17:31:34] Sample 1: LIDAR=(1111.000, 550.000), ROBOT=(1079.000, 528.000), Distance=38.833
+[2026-07-17 17:31:34] Sample 2: LIDAR=(1106.000, 547.000), ROBOT=(1079.000, 528.000), Distance=33.015
+[2026-07-17 17:31:34] Sample 3: LIDAR=(1099.000, 543.000), ROBOT=(1079.000, 528.000), Distance=25.000
+[2026-07-17 17:31:34] Sample 4: LIDAR=(1108.000, 551.000), ROBOT=(1079.000, 528.000), Distance=37.014
+[2026-07-17 17:31:35] Sample 5: LIDAR=(1116.000, 552.000), ROBOT=(1079.000, 528.000), Distance=44.102
+[2026-07-17 17:31:35] Average distance over 5 samples: 35.593
+[2026-07-17 17:31:35] Offset in odometry vs Lidar Detected. Re-Home is reccomended
+[2026-07-17 17:31:35] --- STARTING ITERATION 9 ---
+[2026-07-17 17:31:35] Sent to Tuner: 2,572.0,0,0
+[2026-07-17 17:31:36] Received from Tuner:
+12,30,660,12330
+13,9650,3650,13530
+[2026-07-17 17:31:36] Parsed PIDs -> Lin: (30, 660, 12330) | Ang: (9650, 3650, 13530)
+[2026-07-17 17:31:36] Commanding robot to execute test move
+[2026-07-17 17:31:42] Received J: 2708.0
+[2026-07-17 17:31:42] Finished waiting on Robot
+[2026-07-17 17:31:43] Current cost after test 2708.0
+[2026-07-17 17:31:43] Sample 1: LIDAR=(716.000, 549.000), ROBOT=(684.000, 522.000), Distance=41.869
+[2026-07-17 17:31:43] Sample 2: LIDAR=(711.000, 558.000), ROBOT=(684.000, 522.000), Distance=45.000
+[2026-07-17 17:31:44] Sample 3: LIDAR=(711.000, 563.000), ROBOT=(684.000, 522.000), Distance=49.092
+[2026-07-17 17:31:44] Sample 4: LIDAR=(713.000, 556.000), ROBOT=(684.000, 522.000), Distance=44.688
+[2026-07-17 17:31:44] Sample 5: LIDAR=(715.000, 548.000), ROBOT=(684.000, 522.000), Distance=40.460
+[2026-07-17 17:31:44] Average distance over 5 samples: 44.222
+[2026-07-17 17:31:44] Offset in odometry vs Lidar Detected. Re-Home is reccomended
+[2026-07-17 17:31:45] --- STARTING ITERATION 10 ---
+[2026-07-17 17:31:45] Sent to Tuner: 2,2708.0,0,0
+[2026-07-17 17:31:45] Received from Tuner:
+12,19290,4290,10710
+13,7980,4490,2940
+[2026-07-17 17:31:45] Parsed PIDs -> Lin: (19290, 4290, 10710) | Ang: (7980, 4490, 2940)
+[2026-07-17 17:31:45] Commanding robot to execute test move
+[2026-07-17 17:31:50] Received J: 486.0
+[2026-07-17 17:31:51] Finished waiting on Robot
+[2026-07-17 17:31:51] Current cost after test 486.0
+[2026-07-17 17:31:52] Sample 1: LIDAR=(1965.000, 628.000), ROBOT=(1940.000, 566.000), Distance=66.851
+[2026-07-17 17:31:52] Sample 2: LIDAR=(1964.000, 630.000), ROBOT=(1940.000, 566.000), Distance=68.352
+[2026-07-17 17:31:52] Sample 3: LIDAR=(1957.000, 634.000), ROBOT=(1940.000, 566.000), Distance=70.093
+[2026-07-17 17:31:52] Sample 4: LIDAR=(1962.000, 632.000), ROBOT=(1940.000, 566.000), Distance=69.570
+[2026-07-17 17:31:52] Sample 5: LIDAR=(1952.000, 632.000), ROBOT=(1940.000, 566.000), Distance=67.082
+[2026-07-17 17:31:53] Average distance over 5 samples: 68.390
+[2026-07-17 17:31:53] Offset in odometry vs Lidar Detected. Re-Home is reccomended
+[2026-07-17 17:31:53] --- STARTING ITERATION 11 ---
+[2026-07-17 17:31:53] Sent to Tuner: 2,486.0,0,0
+[2026-07-17 17:31:53] Received from Tuner:
+12,18850,3930,5000
+13,2500,450,210
+[2026-07-17 17:31:53] Parsed PIDs -> Lin: (18850, 3930, 5000) | Ang: (2500, 450, 210)
+[2026-07-17 17:31:53] Commanding robot to execute test move
+[2026-07-17 17:32:04] Received J: 1052.0
+[2026-07-17 17:32:05] Finished waiting on Robot
+[2026-07-17 17:32:05] Current cost after test 1052.0
+[2026-07-17 17:32:06] Sample 1: LIDAR=(1084.000, 644.000), ROBOT=(1056.000, 638.000), Distance=28.636
+[2026-07-17 17:32:06] Sample 2: LIDAR=(1080.000, 643.000), ROBOT=(1056.000, 638.000), Distance=24.515
+[2026-07-17 17:32:06] Sample 3: LIDAR=(1080.000, 643.000), ROBOT=(1056.000, 638.000), Distance=24.515
+[2026-07-17 17:32:06] Sample 4: LIDAR=(1080.000, 640.000), ROBOT=(1056.000, 638.000), Distance=24.083
+[2026-07-17 17:32:06] Sample 5: LIDAR=(1079.000, 641.000), ROBOT=(1056.000, 638.000), Distance=23.195
+[2026-07-17 17:32:06] Average distance over 5 samples: 24.989
+[2026-07-17 17:32:07] --- STARTING ITERATION 12 ---
+[2026-07-17 17:32:07] Sent to Tuner: 2,1052.0,0,0
+[2026-07-17 17:32:07] Received from Tuner:
+12,17000,4740,4080
+13,3920,420,12210
+[2026-07-17 17:32:07] Parsed PIDs -> Lin: (17000, 4740, 4080) | Ang: (3920, 420, 12210)
+[2026-07-17 17:32:07] Commanding robot to execute test move
+[2026-07-17 17:32:20] Received J: 2912.4
+[2026-07-17 17:32:21] Finished waiting on Robot
+[2026-07-17 17:32:21] Current cost after test 2912.4
+[2026-07-17 17:32:22] Sample 1: LIDAR=(1373.000, 1263.000), ROBOT=(1405.000, 1183.000), Distance=86.163
+[2026-07-17 17:32:22] Sample 2: LIDAR=(1375.000, 1261.000), ROBOT=(1405.000, 1183.000), Distance=83.570
+[2026-07-17 17:32:22] Sample 3: LIDAR=(1373.000, 1263.000), ROBOT=(1405.000, 1183.000), Distance=86.163
+[2026-07-17 17:32:22] Sample 4: LIDAR=(1377.000, 1261.000), ROBOT=(1405.000, 1183.000), Distance=82.873
+[2026-07-17 17:32:22] Sample 5: LIDAR=(1371.000, 1263.000), ROBOT=(1405.000, 1183.000), Distance=86.925
+[2026-07-17 17:32:22] Average distance over 5 samples: 85.139
+[2026-07-17 17:32:23] Offset in odometry vs Lidar Detected. Re-Home is reccomended
+[2026-07-17 17:32:23] --- STARTING ITERATION 13 ---
+[2026-07-17 17:32:23] Sent to Tuner: 2,2912.4,0,0
+[2026-07-17 17:32:23] Received from Tuner:
+12,19650,4310,28520
+13,7310,1310,10110
+[2026-07-17 17:32:23] Parsed PIDs -> Lin: (19650, 4310, 28520) | Ang: (7310, 1310, 10110)
+[2026-07-17 17:32:23] Commanding robot to execute test move
+[2026-07-17 17:32:33] Received J: 633.0
+[2026-07-17 17:32:34] Finished waiting on Robot
+[2026-07-17 17:32:34] Current cost after test 633.0
+[2026-07-17 17:32:34] Sample 1: LIDAR=(1765.000, 1248.000), ROBOT=(1801.000, 1168.000), Distance=87.727
+[2026-07-17 17:32:34] Sample 2: LIDAR=(1763.000, 1246.000), ROBOT=(1801.000, 1168.000), Distance=86.764
+[2026-07-17 17:32:35] Sample 3: LIDAR=(1762.000, 1248.000), ROBOT=(1801.000, 1168.000), Distance=89.000
+[2026-07-17 17:32:35] Sample 4: LIDAR=(1763.000, 1248.000), ROBOT=(1801.000, 1168.000), Distance=88.566
+[2026-07-17 17:32:35] Sample 5: LIDAR=(1777.000, 1240.000), ROBOT=(1801.000, 1168.000), Distance=75.895
+[2026-07-17 17:32:35] Average distance over 5 samples: 85.590
+[2026-07-17 17:32:35] Offset in odometry vs Lidar Detected. Re-Home is reccomended
+[2026-07-17 17:32:36] --- STARTING ITERATION 14 ---
+[2026-07-17 17:32:36] Sent to Tuner: 2,633.0,0,0
+[2026-07-17 17:32:36] Received from Tuner:
+12,13800,3810,21660
+13,3800,4560,11500
+[2026-07-17 17:32:36] Parsed PIDs -> Lin: (13800, 3810, 21660) | Ang: (3800, 4560, 11500)
+[2026-07-17 17:32:36] Commanding robot to execute test move
+[2026-07-17 17:32:45] Received J: 585.0
+[2026-07-17 17:32:46] Finished waiting on Robot
+[2026-07-17 17:32:46] Current cost after test 585.0
+[2026-07-17 17:32:47] Sample 1: LIDAR=(1158.000, 1225.000), ROBOT=(1125.000, 1150.000), Distance=81.939
+[2026-07-17 17:32:47] Sample 2: LIDAR=(1153.000, 1222.000), ROBOT=(1125.000, 1150.000), Distance=77.253
+[2026-07-17 17:32:47] Sample 3: LIDAR=(1154.000, 1222.000), ROBOT=(1125.000, 1150.000), Distance=77.621
+[2026-07-17 17:32:47] Sample 4: LIDAR=(1159.000, 1219.000), ROBOT=(1125.000, 1150.000), Distance=76.922
+[2026-07-17 17:32:47] Sample 5: LIDAR=(1152.000, 1220.000), ROBOT=(1125.000, 1150.000), Distance=75.027
+[2026-07-17 17:32:47] Average distance over 5 samples: 77.752
+[2026-07-17 17:32:47] Offset in odometry vs Lidar Detected. Re-Home is reccomended
+[2026-07-17 17:32:48] --- STARTING ITERATION 15 ---
+[2026-07-17 17:32:48] Sent to Tuner: 2,585.0,0,0
+[2026-07-17 17:32:48] Received from Tuner:
+12,11810,4560,28900
+13,7210,4000,2610
+[2026-07-17 17:32:48] Parsed PIDs -> Lin: (11810, 4560, 28900) | Ang: (7210, 4000, 2610)
+[2026-07-17 17:32:48] Commanding robot to execute test move
+[2026-07-17 17:32:58] Received J: 650.0
+[2026-07-17 17:32:58] Finished waiting on Robot
+[2026-07-17 17:32:58] Current cost after test 650.0
+[2026-07-17 17:32:59] Sample 1: LIDAR=(1725.000, 1256.000), ROBOT=(1767.000, 1184.000), Distance=83.355
+[2026-07-17 17:32:59] Sample 2: LIDAR=(1724.000, 1256.000), ROBOT=(1767.000, 1184.000), Distance=83.863
+[2026-07-17 17:32:59] Sample 3: LIDAR=(1726.000, 1256.000), ROBOT=(1767.000, 1184.000), Distance=82.855
+[2026-07-17 17:32:59] Sample 4: LIDAR=(1722.000, 1258.000), ROBOT=(1767.000, 1184.000), Distance=86.608
+[2026-07-17 17:32:59] Sample 5: LIDAR=(1734.000, 1252.000), ROBOT=(1767.000, 1184.000), Distance=75.584
+[2026-07-17 17:33:00] Average distance over 5 samples: 82.453
+[2026-07-17 17:33:00] Offset in odometry vs Lidar Detected. Re-Home is reccomended
+[2026-07-17 17:33:00] --- STARTING ITERATION 16 ---
+[2026-07-17 17:33:00] Sent to Tuner: 2,650.0,0,0
+[2026-07-17 17:33:00] Received from Tuner:
+12,19870,4160,27000
+13,1780,4460,7070
+[2026-07-17 17:33:00] Parsed PIDs -> Lin: (19870, 4160, 27000) | Ang: (1780, 4460, 7070)
+[2026-07-17 17:33:01] Commanding robot to execute test move
+[2026-07-17 17:33:10] Received J: 562.0
+[2026-07-17 17:33:11] Finished waiting on Robot
+[2026-07-17 17:33:11] Current cost after test 562.0
+[2026-07-17 17:33:12] Sample 1: LIDAR=(1109.000, 1252.000), ROBOT=(1097.000, 1207.000), Distance=46.573
+[2026-07-17 17:33:12] Sample 2: LIDAR=(1103.000, 1249.000), ROBOT=(1097.000, 1207.000), Distance=42.426
+[2026-07-17 17:33:12] Sample 3: LIDAR=(1103.000, 1249.000), ROBOT=(1097.000, 1207.000), Distance=42.426
+[2026-07-17 17:33:12] Sample 4: LIDAR=(1105.000, 1251.000), ROBOT=(1097.000, 1207.000), Distance=44.721
+[2026-07-17 17:33:12] Sample 5: LIDAR=(1103.000, 1250.000), ROBOT=(1097.000, 1207.000), Distance=43.417
+[2026-07-17 17:33:12] Average distance over 5 samples: 43.913
+[2026-07-17 17:33:12] Offset in odometry vs Lidar Detected. Re-Home is reccomended
+[2026-07-17 17:33:13] --- STARTING ITERATION 17 ---
+[2026-07-17 17:33:13] Sent to Tuner: 2,562.0,0,0
+[2026-07-17 17:33:13] Received from Tuner:
+12,19420,4840,20200
+13,2940,2470,2610
+[2026-07-17 17:33:13] Parsed PIDs -> Lin: (19420, 4840, 20200) | Ang: (2940, 2470, 2610)
+[2026-07-17 17:33:13] Commanding robot to execute test move
+[2026-07-17 17:33:24] Received J: 493.0
+[2026-07-17 17:33:24] Finished waiting on Robot
+[2026-07-17 17:33:24] Current cost after test 493.0
+[2026-07-17 17:33:25] Sample 1: LIDAR=(1828.000, 1256.000), ROBOT=(1849.000, 1191.000), Distance=68.308
+[2026-07-17 17:33:25] Sample 2: LIDAR=(1823.000, 1255.000), ROBOT=(1849.000, 1191.000), Distance=69.080
+[2026-07-17 17:33:25] Sample 3: LIDAR=(1825.000, 1255.000), ROBOT=(1849.000, 1191.000), Distance=68.352
+[2026-07-17 17:33:25] Sample 4: LIDAR=(1828.000, 1257.000), ROBOT=(1849.000, 1191.000), Distance=69.260
+[2026-07-17 17:33:25] Sample 5: LIDAR=(1832.000, 1255.000), ROBOT=(1849.000, 1191.000), Distance=66.219
+[2026-07-17 17:33:26] Average distance over 5 samples: 68.244
+[2026-07-17 17:33:26] Offset in odometry vs Lidar Detected. Re-Home is reccomended
+[2026-07-17 17:33:26] --- STARTING ITERATION 18 ---
+[2026-07-17 17:33:26] Sent to Tuner: 2,493.0,0,0
+[2026-07-17 17:33:26] Received from Tuner:
+12,14300,4050,29710
+13,6850,2820,970
+[2026-07-17 17:33:26] Parsed PIDs -> Lin: (14300, 4050, 29710) | Ang: (6850, 2820, 970)
+[2026-07-17 17:33:27] Commanding robot to execute test move
+[2026-07-17 17:33:38] Received J: 1080.0
+[2026-07-17 17:33:38] Finished waiting on Robot
+[2026-07-17 17:33:39] Current cost after test 1080.0
+[2026-07-17 17:33:39] Sample 1: LIDAR=(1220.000, 1259.000), ROBOT=(1216.000, 1213.000), Distance=46.174
+[2026-07-17 17:33:39] Sample 2: LIDAR=(1220.000, 1260.000), ROBOT=(1216.000, 1213.000), Distance=47.170
+[2026-07-17 17:33:40] Sample 3: LIDAR=(1223.000, 1260.000), ROBOT=(1216.000, 1213.000), Distance=47.518
+[2026-07-17 17:33:40] Sample 4: LIDAR=(1223.000, 1260.000), ROBOT=(1216.000, 1213.000), Distance=47.518
+[2026-07-17 17:33:40] Sample 5: LIDAR=(1222.000, 1262.000), ROBOT=(1216.000, 1213.000), Distance=49.366
+[2026-07-17 17:33:40] Average distance over 5 samples: 47.549
+[2026-07-17 17:33:40] Offset in odometry vs Lidar Detected. Re-Home is reccomended
+[2026-07-17 17:33:41] --- STARTING ITERATION 19 ---
+[2026-07-17 17:33:41] Sent to Tuner: 2,1080.0,0,0
+[2026-07-17 17:33:41] Received from Tuner:
+12,16320,4530,25320
+13,1970,4430,13160
+[2026-07-17 17:33:41] Parsed PIDs -> Lin: (16320, 4530, 25320) | Ang: (1970, 4430, 13160)
+[2026-07-17 17:33:41] Commanding robot to execute test move
+[2026-07-17 17:33:51] Received J: 540.0
+[2026-07-17 17:33:52] Finished waiting on Robot
+[2026-07-17 17:33:52] Current cost after test 540.0
+[2026-07-17 17:33:53] Sample 1: LIDAR=(1789.000, 1165.000), ROBOT=(1816.000, 1110.000), Distance=61.270
+[2026-07-17 17:33:53] Sample 2: LIDAR=(1789.000, 1165.000), ROBOT=(1816.000, 1110.000), Distance=61.270
+[2026-07-17 17:33:53] Sample 3: LIDAR=(1783.000, 1166.000), ROBOT=(1816.000, 1110.000), Distance=65.000
+[2026-07-17 17:33:53] Sample 4: LIDAR=(1790.000, 1162.000), ROBOT=(1816.000, 1110.000), Distance=58.138
+[2026-07-17 17:33:53] Sample 5: LIDAR=(1790.000, 1163.000), ROBOT=(1816.000, 1110.000), Distance=59.034
+[2026-07-17 17:33:53] Average distance over 5 samples: 60.942
+[2026-07-17 17:33:53] Offset in odometry vs Lidar Detected. Re-Home is reccomended
+[2026-07-17 17:33:54] --- STARTING ITERATION 20 ---
+[2026-07-17 17:33:54] Sent to Tuner: 2,540.0,0,0
+[2026-07-17 17:33:54] Received from Tuner:
+12,19520,4940,15400
+13,8920,4880,12760
+[2026-07-17 17:33:54] Parsed PIDs -> Lin: (19520, 4940, 15400) | Ang: (8920, 4880, 12760)
+[2026-07-17 17:33:54] Commanding robot to execute test move
+[2026-07-17 17:34:05] Received J: 475.0
+[2026-07-17 17:34:06] Finished waiting on Robot
+[2026-07-17 17:34:06] Current cost after test 475.0
+[2026-07-17 17:34:06] Sample 1: LIDAR=(1089.000, 1179.000), ROBOT=(1067.000, 1143.000), Distance=42.190
+[2026-07-17 17:34:07] Sample 2: LIDAR=(1091.000, 1180.000), ROBOT=(1067.000, 1143.000), Distance=44.102
+[2026-07-17 17:34:07] Sample 3: LIDAR=(1090.000, 1180.000), ROBOT=(1067.000, 1143.000), Distance=43.566
+[2026-07-17 17:34:07] Sample 4: LIDAR=(1093.000, 1183.000), ROBOT=(1067.000, 1143.000), Distance=47.707
+[2026-07-17 17:34:07] Sample 5: LIDAR=(1086.000, 1178.000), ROBOT=(1067.000, 1143.000), Distance=39.825
+[2026-07-17 17:34:07] Average distance over 5 samples: 43.478
+[2026-07-17 17:34:07] Offset in odometry vs Lidar Detected. Re-Home is reccomended
+[2026-07-17 17:34:08] --- STARTING ITERATION 21 ---
+[2026-07-17 17:34:08] Sent to Tuner: 2,475.0,0,0
+[2026-07-17 17:34:08] Received from Tuner:
+12,17900,3360,23710
+13,5920,4090,9420
+[2026-07-17 17:34:08] Parsed PIDs -> Lin: (17900, 3360, 23710) | Ang: (5920, 4090, 9420)
+[2026-07-17 17:34:08] Commanding robot to execute test move
+[2026-07-17 17:34:16] Received J: 558.0
+[2026-07-17 17:34:17] Finished waiting on Robot
+[2026-07-17 17:34:17] Current cost after test 558.0
+[2026-07-17 17:34:17] Sample 1: LIDAR=(1803.000, 1197.000), ROBOT=(1832.000, 1148.000), Distance=56.939
+[2026-07-17 17:34:18] Sample 2: LIDAR=(1808.000, 1195.000), ROBOT=(1832.000, 1148.000), Distance=52.773
+[2026-07-17 17:34:18] Sample 3: LIDAR=(1816.000, 1194.000), ROBOT=(1832.000, 1148.000), Distance=48.703
+[2026-07-17 17:34:18] Sample 4: LIDAR=(1811.000, 1194.000), ROBOT=(1832.000, 1148.000), Distance=50.567
+[2026-07-17 17:34:18] Sample 5: LIDAR=(1809.000, 1194.000), ROBOT=(1832.000, 1148.000), Distance=51.430
+[2026-07-17 17:34:18] Average distance over 5 samples: 52.082
+[2026-07-17 17:34:18] Offset in odometry vs Lidar Detected. Re-Home is reccomended
+[2026-07-17 17:34:19] --- STARTING ITERATION 22 ---
+[2026-07-17 17:34:19] Sent to Tuner: 2,558.0,0,0
+[2026-07-17 17:34:19] Received from Tuner:
+12,13340,4350,23430
+13,6000,3100,1100
+[2026-07-17 17:34:19] Parsed PIDs -> Lin: (13340, 4350, 23430) | Ang: (6000, 3100, 1100)
+[2026-07-17 17:34:19] Commanding robot to execute test move
+[2026-07-17 17:34:31] Received J: 1021.0
+[2026-07-17 17:34:31] Finished waiting on Robot
+[2026-07-17 17:34:32] Current cost after test 1021.0
+[2026-07-17 17:34:32] Sample 1: LIDAR=(1132.000, 1201.000), ROBOT=(1165.000, 1164.000), Distance=49.578
+[2026-07-17 17:34:32] Sample 2: LIDAR=(1132.000, 1201.000), ROBOT=(1165.000, 1164.000), Distance=49.578
+[2026-07-17 17:34:32] Sample 3: LIDAR=(1134.000, 1201.000), ROBOT=(1165.000, 1164.000), Distance=48.270
+[2026-07-17 17:34:33] Sample 4: LIDAR=(1133.000, 1201.000), ROBOT=(1165.000, 1164.000), Distance=48.918
+[2026-07-17 17:34:33] Sample 5: LIDAR=(1133.000, 1201.000), ROBOT=(1165.000, 1164.000), Distance=48.918
+[2026-07-17 17:34:33] Average distance over 5 samples: 49.053
+[2026-07-17 17:34:33] Offset in odometry vs Lidar Detected. Re-Home is reccomended
+[2026-07-17 17:34:33] --- STARTING ITERATION 23 ---
+[2026-07-17 17:34:34] Sent to Tuner: 2,1021.0,0,0
+[2026-07-17 17:34:34] Received from Tuner:
+12,17620,5000,27790
+13,4350,3190,14630
+[2026-07-17 17:34:34] Parsed PIDs -> Lin: (17620, 5000, 27790) | Ang: (4350, 3190, 14630)
+[2026-07-17 17:34:34] Commanding robot to execute test move
+[2026-07-17 17:34:43] Received J: 537.0
+[2026-07-17 17:34:44] Finished waiting on Robot
+[2026-07-17 17:34:44] Current cost after test 537.0
+[2026-07-17 17:34:44] Sample 1: LIDAR=(1818.000, 1160.000), ROBOT=(1844.000, 1119.000), Distance=48.549
+[2026-07-17 17:34:45] Sample 2: LIDAR=(1826.000, 1154.000), ROBOT=(1844.000, 1119.000), Distance=39.357
+[2026-07-17 17:34:45] Sample 3: LIDAR=(1829.000, 1157.000), ROBOT=(1844.000, 1119.000), Distance=40.853
+[2026-07-17 17:34:45] Sample 4: LIDAR=(1827.000, 1159.000), ROBOT=(1844.000, 1119.000), Distance=43.463
+[2026-07-17 17:34:45] Sample 5: LIDAR=(1832.000, 1160.000), ROBOT=(1844.000, 1119.000), Distance=42.720
+[2026-07-17 17:34:45] Average distance over 5 samples: 42.988
+[2026-07-17 17:34:45] Offset in odometry vs Lidar Detected. Re-Home is reccomended
+[2026-07-17 17:34:46] --- STARTING ITERATION 24 ---
+[2026-07-17 17:34:46] Sent to Tuner: 2,537.0,0,0
+[2026-07-17 17:34:46] Received from Tuner:
+12,12430,4490,29700
+13,3760,3320,12200
+[2026-07-17 17:34:46] Parsed PIDs -> Lin: (12430, 4490, 29700) | Ang: (3760, 3320, 12200)
+[2026-07-17 17:34:46] Commanding robot to execute test move
+[2026-07-17 17:34:57] Received J: 685.0
+[2026-07-17 17:34:58] Finished waiting on Robot
+[2026-07-17 17:34:58] Current cost after test 685.0
+[2026-07-17 17:34:59] Sample 1: LIDAR=(1201.000, 1120.000), ROBOT=(1188.000, 1104.000), Distance=20.616
+[2026-07-17 17:34:59] Sample 2: LIDAR=(1197.000, 1124.000), ROBOT=(1188.000, 1104.000), Distance=21.932
+[2026-07-17 17:34:59] Sample 3: LIDAR=(1207.000, 1132.000), ROBOT=(1188.000, 1104.000), Distance=33.838
+[2026-07-17 17:34:59] Sample 4: LIDAR=(1189.000, 1123.000), ROBOT=(1188.000, 1104.000), Distance=19.026
+[2026-07-17 17:34:59] Sample 5: LIDAR=(1176.000, 1130.000), ROBOT=(1188.000, 1104.000), Distance=28.636
+[2026-07-17 17:34:59] Average distance over 5 samples: 24.809
+[2026-07-17 17:35:00] --- STARTING ITERATION 25 ---
+[2026-07-17 17:35:00] Sent to Tuner: 2,685.0,0,0
+[2026-07-17 17:35:00] Received from Tuner:
+12,15720,4450,26650
+13,4060,4360,10180
+[2026-07-17 17:35:00] Parsed PIDs -> Lin: (15720, 4450, 26650) | Ang: (4060, 4360, 10180)
+[2026-07-17 17:35:00] Commanding robot to execute test move
+[2026-07-17 17:35:09] Received J: 556.0
+[2026-07-17 17:35:09] Finished waiting on Robot
+[2026-07-17 17:35:10] Current cost after test 556.0
+[2026-07-17 17:35:10] Sample 1: LIDAR=(1761.000, 1117.000), ROBOT=(1811.000, 1076.000), Distance=64.661
+[2026-07-17 17:35:10] Sample 2: LIDAR=(1756.000, 1119.000), ROBOT=(1811.000, 1076.000), Distance=69.814
+[2026-07-17 17:35:10] Sample 3: LIDAR=(1766.000, 1112.000), ROBOT=(1811.000, 1076.000), Distance=57.628
+[2026-07-17 17:35:10] Sample 4: LIDAR=(1763.000, 1116.000), ROBOT=(1811.000, 1076.000), Distance=62.482
+[2026-07-17 17:35:11] Sample 5: LIDAR=(1755.000, 1118.000), ROBOT=(1811.000, 1076.000), Distance=70.000
+[2026-07-17 17:35:11] Average distance over 5 samples: 64.917
+[2026-07-17 17:35:11] Offset in odometry vs Lidar Detected. Re-Home is reccomended
+[2026-07-17 17:35:11] --- STARTING ITERATION 26 ---
+[2026-07-17 17:35:11] Sent to Tuner: 2,556.0,0,0
+[2026-07-17 17:35:11] Received from Tuner:
+14,0,0,0
+[2026-07-17 17:35:11] Warning: Missing one of the PID sets in payload. Lin: False, Ang: False
+[2026-07-17 17:35:12] Tuning run stopped.
