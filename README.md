@@ -85,10 +85,10 @@ Each optimization run tuned **6 PID gains** (`Kp_lin, Ki_lin, Kd_lin, Kp_ang, Ki
 If you use these datasets or logs in your research, please cite the accompanying paper:
 
 ```bibtex
-@article{your_paper_key_2026,
-  title   = {Your Paper Title Here},
-  author  = {George Ktistakis and Co-authors},
-  journal = {Conference / Journal Name},
+@article{TBD,
+  title   = {TBD},
+  author  = {TBD},
+  journal = {TBD},
   year    = {2026}
 }
 ```
