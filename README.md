@@ -16,7 +16,8 @@ Official experimental dataset and raw logs accompanying our study on black-box o
 │   │   ├── bayesian_optimization_results.txt
 │   │   ├── cmaes_optimization_results.txt
 │   │   ├── pso_optimization_results.txt
-│   │   └── spsa_optimization_results.txt
+│   │   ├── pso_optimization_results.txt
+│   │   └── MATLAB Terminal Outputs.txt
 │   └── real_world/
 │       ├── bo_l/          # Bayesian Optimization (Local) hardware & robot logs
 │       ├── cma_es/        # CMA-ES optimization results & robot logs
